@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap'); 
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    background-color:#ffd1dc;
+    font-family: 'press start 2p', cursive;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    background-color: #e6e6fa;
+  border: 4px solid #b19ffb;
+  border-radius: 12px; /*redondea los bordes ligeramente */
+  padding: 25px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 8px 0 #8b72e0; /*lo que le dara ese toque retro */
+  text-align: center; /*centra el texto */
+}
+
+.titulo-principal {
+  font-size: 1.2rem;
+  color: #5b42a9;
+  margin-bottom: 20px;
+}  
+
+.input-container {
+    display:flex;
+    gap:10px;
+    margin-bottom: 25px;
+}
+
+#task-input {
+  flex: 1;
+  padding: 10px; /* espaciado interno para que el texto no toque los bordes*/
+  border: 3px solid #b19ffb;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.7rem;
+  outline: none;
+  background-color: #ffffff;
+}
+
+#add-btn {
+  background-color: #fff275;
+  border: 3px solid #e6c800;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-family: inherit;
+  font-size: 0.6rem;
+  color: #5b42a9;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #d4b200;
+} 
+
+#add-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #fa8cf8;
+} 
+
+#task-list {
+  list-style: none;
+}
+
+#task-list li {
+  background-color: #ffffff;
+  border: 2px solid #b19ffb;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.65rem;
+  color: #333333;
+}
+
+/* Tacha el texto de la tarea/task  */
+#task-list li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Estilo del botón de borrar X */
+.delete-btn {
+  background-color: #ff9aa2;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  padding: 2px 6px;
+  font-family: inherit;
+  font-size: 0.6rem;
+} 
+
+/* Estilos para las divisiones de secciones */
+.seccion-tareas {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.seccion-tareas h2 {
+    font-size: 0.8rem;
+    color: #5b42a9;
+    margin-bottom: 10px;
+}
+
+#pending-list, #completed-list {
+    list-style: none;
+}
+
+/* Estilo general para las tarjetas de tareas en las listas */
+.seccion-tareas li {
+    background-color: #ffffff;
+    border: 2px solid #b19ffb;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.65rem;
+    color: #333333;
+    cursor: pointer;
+}
+
+/* Tareas completadas (tachadas y con un tono más suave) */
+#completed-list li {
+    text-decoration: line-through;
+    opacity: 0.6;
+    border-color: #d3c7ff;
+}
+
+.delete-btn {
+    background-color: #ff9aa2;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    padding: 2px 6px;
+    font-family: inherit;
+    font-size: 0.6rem;
+} 
+
+
+
+
+
+
+
+
+
+
+
+
+
+

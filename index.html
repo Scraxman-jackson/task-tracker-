@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="titulo-principal">👻 Task Tracker 🦩</h1>
+        
+        <div class="input-container">
+            <input type="text" id="task-input" placeholder="nueva tarea ...">
+            <button id="add-btn">Agregar</button>
+        </div>
+
+        <!-- Apartado de Pendientes -->
+        <div class="seccion-tareas">
+            <h2>🐰 Pendientes</h2>
+            <ul id="pending-list"></ul>
+        </div>
+
+        <!-- Apartado de Completados -->
+        <div class="seccion-tareas">
+            <h2>💕 Completados</h2>
+            <ul id="completed-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>     
